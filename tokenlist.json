@@ -6,11 +6,11 @@
     "defi",
     "unhackable"
   ],
-  "timestamp": "2026-11-30T05:56:11Z",
+  "timestamp": "2026-11-30T18:25:59Z",
   "version": {
     "major": 0,
     "minor": 0,
-    "patch": 667
+    "patch": 668
   },
   "tokens": [
     {
@@ -20017,6 +20017,14 @@
       "name": "Zscaler",
       "symbol": "ZS",
       "decimals": 18
+    },
+    {
+      "chainId": 5042,
+      "address": "0x10DEDcBc9601aeC2A941EDbB4D13FcA7Fc820f38",
+      "name": "XTEN",
+      "symbol": "XTEN",
+      "decimals": 6,
+      "logoURI": "https://assets.coingecko.com/coins/images/102179927/standard/extended.png?1793359432"
     },
     {
       "chainId": 8453,
