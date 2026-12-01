@@ -6,11 +6,11 @@
     "defi",
     "unhackable"
   ],
-  "timestamp": "2026-11-30T18:25:59Z",
+  "timestamp": "2026-12-01T14:00:19Z",
   "version": {
     "major": 0,
     "minor": 0,
-    "patch": 668
+    "patch": 669
   },
   "tokens": [
     {
@@ -4832,27 +4832,6 @@
           },
           "42161": {
             "tokenAddress": "0xe7bEf5CC7750820516162f5f5b520e9aa510a466"
-          }
-        }
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0xd26114cd6EE289AccF82350c8d8487fedB8A0C07",
-      "name": "OMG Network",
-      "symbol": "OMG",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/776/thumb/OMG_Network.jpg?1591167168",
-      "extensions": {
-        "bridgeInfo": {
-          "130": {
-            "tokenAddress": "0x5949b9200dF1e77878dB3D061e43cF878Ee37383"
-          },
-          "137": {
-            "tokenAddress": "0x62414D03084EeB269E18C970a21f45D2967F0170"
-          },
-          "42161": {
-            "tokenAddress": "0xd962C1895c46AC0378C502c207748b7061421e8e"
           }
         }
       }
@@ -13730,21 +13709,6 @@
     },
     {
       "chainId": 130,
-      "address": "0x5949b9200dF1e77878dB3D061e43cF878Ee37383",
-      "name": "OMG Network",
-      "symbol": "OMG",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/776/thumb/OMG_Network.jpg?1591167168",
-      "extensions": {
-        "bridgeInfo": {
-          "1": {
-            "tokenAddress": "0xd26114cd6EE289AccF82350c8d8487fedB8A0C07"
-          }
-        }
-      }
-    },
-    {
-      "chainId": 130,
       "address": "0xf5614D20c13D5BF2F9e640f00B7B2B76959Eb0E3",
       "name": "Omni Network",
       "symbol": "OMNI",
@@ -17281,14 +17245,7 @@
       "name": "OMG Network",
       "symbol": "OMG",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/776/thumb/OMG_Network.jpg?1591167168",
-      "extensions": {
-        "bridgeInfo": {
-          "1": {
-            "tokenAddress": "0xd26114cd6EE289AccF82350c8d8487fedB8A0C07"
-          }
-        }
-      }
+      "logoURI": "https://assets.coingecko.com/coins/images/776/thumb/OMG_Network.jpg?1591167168"
     },
     {
       "chainId": 137,
@@ -24061,21 +24018,6 @@
         "bridgeInfo": {
           "1": {
             "tokenAddress": "0x75231F58b43240C9718Dd58B4967c5114342a86c"
-          }
-        }
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0xd962C1895c46AC0378C502c207748b7061421e8e",
-      "name": "OMG Network",
-      "symbol": "OMG",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/776/thumb/OMG_Network.jpg?1591167168",
-      "extensions": {
-        "bridgeInfo": {
-          "1": {
-            "tokenAddress": "0xd26114cd6EE289AccF82350c8d8487fedB8A0C07"
           }
         }
       }
